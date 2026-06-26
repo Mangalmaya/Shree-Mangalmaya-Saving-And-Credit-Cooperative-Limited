@@ -1,0 +1,6 @@
+{
+  "name": "Beverage Hub",
+  "description": "A luxury e-commerce mobile application for fine artisanal beverages with distinct Customer and Admin portals, built with Firebase and modern Material 3.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "246594099532",
+    "project_id": "bevrage-d0967",
+    "storage_bucket": "bevrage-d0967.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:246594099532:android:c9225bdcf6efb22a5a57e9",
+        "android_client_info": {
+          "package_name": "com.beverage.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDKl0mqxLzpUHT5-f6IMU2x5a1iDuo3ICI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
